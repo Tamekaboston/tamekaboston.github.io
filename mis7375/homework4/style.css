@@ -1,0 +1,137 @@
+/*
+  Program Name: style.css
+  Author: Tameka Boston
+  Date Created: 2026-10-22
+  Date Last Edited: 2026-12-04
+  Version: 4.0
+  Description: Stylesheet for Sugarland Medical registration
+  with content protection, personalized greetings and iframe styling
+*/
+
+/* Page background, text and headings */
+body {
+  background-color: #eef6f6;
+  color: #1f3a3a;
+  font-family: Verdana, sans-serif;
+  margin: 0;
+}
+
+h1, h2 {
+  font-family: Georgia, serif;
+  color: #0b6e6e;
+}
+
+td {
+  padding: 4px 8px;
+  vertical-align: top;
+}
+
+/* Protect the header from scrolling out of the viewport */
+#header {
+  background-color: #0b6e6e;
+  padding: 10px 30px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+#header h1 {
+  color: #ffffff;
+  margin: 0;
+}
+
+/* Reserve space so the fixed footer does not cover the form */
+#main {
+  padding: 10px 30px 140px;
+}
+
+/* Keep the footer visible while scrolling */
+#footer {
+  background-color: #1f3a3a;
+  color: #eef6f6;
+  padding: 10px 30px;
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  box-sizing: border-box;
+  z-index: 1000;
+}
+
+/* Form labels, date, live clock and contact button */
+.label {
+  text-align: right;
+  font-weight: bold;
+  color: #0b6e6e;
+}
+
+.today {
+  text-align: right;
+  color: #ffe8cf;
+}
+
+.btn {
+  background-color: #f4a261;
+  color: #1f3a3a;
+  padding: 6px 16px;
+  text-decoration: none;
+}
+
+/* Reserve space for validation messages below each field */
+.field-error {
+  min-height: 1.1em;
+  font-size: 11px;
+  color: #b00020;
+  max-width: 260px;
+}
+
+/* Highlight the Social Security field */
+input[name="ssn"] {
+  background-color: #fff8e7;
+}
+
+/* Style the personalized greeting generated from the first name cookie */
+#welcomeUser {
+  color: #ffffff;
+  font-weight: bold;
+  padding: 5px 0;
+}
+
+/* Style the checkbox and message for returning users */
+#newUserBox {
+  color: #ffe8cf;
+  font-size: 13px;
+}
+
+/* Style the welcome message retrieved through Fetch API */
+#welcomeMessage {
+  color: #1f3a3a;
+  font-size: 14px;
+}
+
+/* Style the patient registration instructions displayed in the iframe */
+iframe {
+  border: 1px solid #0b6e6e;
+  background-color: #ffffff;
+  max-width: 100%;
+  margin-bottom: 15px;
+}
+
+/* Hyperlink colors */
+a:link {
+  color: #0b6e6e;
+}
+
+a:visited {
+  color: #6a4c93;
+}
+
+#footer a:link, #footer a:visited {
+  color: #ffd6a5;
+}
+
+#footer a.btn:link, #footer a.btn:visited {
+  color: #1f3a3a;
+}
+
+/* End of style.css */
